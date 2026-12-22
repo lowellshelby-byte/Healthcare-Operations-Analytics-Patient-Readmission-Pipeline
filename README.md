@@ -32,8 +32,8 @@ Engineered features mapping raw ICD-9 clinical codes and mapped clinical outlier
 Synthesized data into an interactive dashboard for hospital administrators to target at-risk groups.
 
 
-├── README.md               <- Project overview and pipeline architecture.
-├── Capstone_Excel.xlsx     <- Initial explored dataset & pivot table prototypes.
-├── readmission_queries.sql <- Production SQL queries for data aggregation.
-├── data_engineering.py     <- Python Pandas script for ICD-9 mapping & EDA.
-└── Readmission_Tableau.twbx <- Packaged Tableau workbook file.
+├── README.md                          <- Project overview and pipeline architecture.
+├── Readmission Analysis_Excel.xlsx    <- Initial explored dataset & pivot table prototypes.
+├── Readmission Analysis_SQL.sql       <- SQL queries for data aggregation.
+├── Readmission Analysis_Python.ipynb  <- Python (Pandas) notebook for ICD-9 mapping & EDA.
+└── Readmission Analysis_Tableau.twb   <- Tableau workbook file.
