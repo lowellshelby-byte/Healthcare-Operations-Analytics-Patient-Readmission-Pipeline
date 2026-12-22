@@ -15,6 +15,23 @@ By putting together data cleaning, and visuals, this pipeline equips healthcare 
 * Target clinical intervention strategies to minimize readmissions.
 
 ---
+## Key Findings
+
+Based on 101,766 inpatient encounters (71,518 unique patients). "Readmitted" means the patient returned within 30 days. Overall, **11.2%** of encounters were readmitted within 30 days, and 46.1% were readmitted at some point.
+
+| Factor | Lower-risk group | Higher-risk group |
+|---|---|---|
+| Prior inpatient visits (preceding year) | 0 visits: **8.4%** | 3+ visits: **25.7%** |
+| Prior emergency visits (preceding year) | 0 visits: **10.5%** | 3 visits: **20.3%** |
+| Length of stay | 1-3 days: **9.7%** | 8-14 days: **13.4%** |
+| Insulin | Not prescribed: **10.0%** | Dose lowered: **13.9%** |
+| Age group | 50-60: **9.7%** | 80-90: **12.1%** |
+
+**Takeaway:** prior hospital use is the strongest signal. Patients with 3 or more inpatient visits in the preceding year were readmitted at about 3x the rate of patients with none, so care-management outreach is best targeted at frequent returners, ahead of any age group.
+
+*Notes: rates are per encounter, so a patient with several encounters appears more than once. These are associations in the data, not proof of cause.*
+
+---
 
 ## Data Pipeline Architecture
 
