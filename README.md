@@ -4,6 +4,8 @@ An end-to-end pipeline developed to uncover clinical and demographic factors beh
 
 **[View the Interactive Tableau Dashboard Here](https://public.tableau.com/views/ReadmissionsAnalysis_Tableau/PatientReadmission?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
+[![Tableau dashboard: readmissions by age, diagnoses vs emergencies, meds and lab procedures](images/tableau_dashboard.png)](https://public.tableau.com/views/ReadmissionsAnalysis_Tableau/PatientReadmission)
+
 ---
 
 ## Executive Summary
